@@ -1,0 +1,70 @@
+{
+    "rankings": [
+        {
+            "rank": 1,
+            "model": "Vision Transformer",
+            "metrics": {
+                "accuracy": 0.99875,
+                "precision": 0.9985734664764622,
+                "recall": 1.0,
+                "f1_score": 0.9992862241256245
+            }
+        },
+        {
+            "rank": 2,
+            "model": "Basic CNN",
+            "metrics": {
+                "accuracy": 0.99125,
+                "precision": 0.9900990099009901,
+                "recall": 1.0,
+                "f1_score": 0.9950248756218906
+            }
+        },
+        {
+            "rank": 3,
+            "model": "SVM",
+            "metrics": {
+                "accuracy": 0.9537,
+                "precision": 0.9702,
+                "recall": 0.9771,
+                "f1_score": 0.9737
+            }
+        },
+        {
+            "rank": 4,
+            "model": "Hybrid CNN-ViT",
+            "metrics": {
+                "accuracy": 0.89625,
+                "precision": 0.8990944372574385,
+                "recall": 0.9928571428571429,
+                "f1_score": 0.9436524100475221
+            }
+        },
+        {
+            "rank": 5,
+            "model": "ResNet50",
+            "metrics": {
+                "accuracy": 0.875,
+                "precision": 0.875,
+                "recall": 1.0,
+                "f1_score": 0.9333333333333333
+            }
+        },
+        {
+            "rank": 6,
+            "model": "EfficientNet-B0",
+            "metrics": {
+                "accuracy": 0.83875,
+                "precision": 0.8884353741496599,
+                "recall": 0.9328571428571428,
+                "f1_score": 0.9101045296167247
+            }
+        }
+    ],
+    "champion": "Vision Transformer",
+    "perfect_recall_models": [
+        "Basic CNN",
+        "ResNet50",
+        "Vision Transformer"
+    ]
+}

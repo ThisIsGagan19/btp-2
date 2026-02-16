@@ -1,0 +1,35 @@
+{
+  "raw": {
+    "genuine": 500,
+    "tampered": 3500,
+    "total": 4000
+  },
+  "processed": {
+    "train": {
+      "genuine": 350,
+      "fake": 2450,
+      "total": 2800
+    },
+    "test": {
+      "genuine": 100,
+      "fake": 700,
+      "total": 800
+    },
+    "validation": {
+      "genuine": 50,
+      "fake": 350,
+      "total": 400
+    },
+    "total": 4000
+  },
+  "ratios": {
+    "train": 70.0,
+    "test": 20.0,
+    "validation": 10.0
+  },
+  "balance": {
+    "genuine": 500,
+    "fake": 3500,
+    "ratio": 7.0
+  }
+}
