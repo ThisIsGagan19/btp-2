@@ -1,4 +1,23 @@
+# Dataset (large)
 /dataset
-/models
-/notebooks
 /qr-paper.zip
+
+# Model weights (too large for GitHub)
+/models/*.pth
+/models/*.pkl
+/models/vit_best/
+/models/*.safetensors
+
+# Training logs (large)
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+/venv/
+
+# OS files
+.DS_Store

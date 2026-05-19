@@ -6,9 +6,9 @@
   },
   "processed": {
     "train": {
-      "genuine": 350,
+      "genuine": 2100,
       "fake": 2450,
-      "total": 2800
+      "total": 4550
     },
     "test": {
       "genuine": 100,
@@ -20,16 +20,16 @@
       "fake": 350,
       "total": 400
     },
-    "total": 4000
+    "total": 5750
   },
   "ratios": {
-    "train": 70.0,
-    "test": 20.0,
-    "validation": 10.0
+    "train": 79.1,
+    "test": 13.9,
+    "validation": 7.0
   },
   "balance": {
-    "genuine": 500,
+    "genuine": 2250,
     "fake": 3500,
-    "ratio": 7.0
+    "ratio": 1.6
   }
 }
